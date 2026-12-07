@@ -1,0 +1,5 @@
+# PenX Dating post log
+One line per post: publish date | theme (category) | hook
+
+- 2026-12-06 | 4 safety rules before your first date (value: safety) | Unatafuta mpenzi mtandaoni? Soma hizi 4 kwanza.
+- 2026-12-08 | First-date ideas under TSh 20,000 (value: date ideas) | Date ya kwanza chini ya TSh 20,000? Inawezekana kabisa.
